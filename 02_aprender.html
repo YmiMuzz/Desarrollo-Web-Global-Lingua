@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Global Lingua</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <header>
+            <div class="headerIzq">
+                <a href="index.html"><img src="images/iconoIdioa.png" alt="Global Lingua"></a>
+                <h1>Global Lingua</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="01_oferta.html">Oferta Academica</a></li>
+                    <li><a href="02_aprender.html">Aprender</a></li>
+                    <li><a href="03_sucursales.html">Sucursales</a></li>
+                </ul>
+            </nav>
+        </header>
+      <!-- ===== Sección de formularios simulados ===== -->
+<section class="formularios">
+  <h2>Registrarse</h2>
+  <form action="#" method="post">
+    <label for="nombre">Nombre completo:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required><br><br>
+
+    <label for="correo">Correo electrónico:</label><br>
+    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+
+    <label for="contrasena">Contraseña:</label><br>
+    <input type="password" id="contrasena" name="contrasena" placeholder="Crea una contraseña" required><br><br>
+
+    <label for="idioma">Idioma de interés:</label><br>
+    <select id="idioma" name="idioma">
+      <option value="">Selecciona un idioma</option>
+      <option value="ingles">Inglés</option>
+      <option value="frances">Francés</option>
+      <option value="aleman">Alemán</option>
+    </select>
+    <br>
+    <br>
+
+    <label for="pais">País:</label><br>
+    <input type="text" id="pais" name="pais" placeholder="Ej. México"><br><br>
+
+    <input type="submit" value="Registrarse">
+  </form>
+</section>
+
+<hr><br>
+
+<section class="formularios">
+  <h2>Enviar pregunta | Dudas</h2>
+  <form action="#" method="post">
+    <label for="nombreP">Tu nombre:</label><br>
+    <input type="text" id="nombreP" name="nombreP" placeholder="Tu nombre"><br><br>
+
+    <label for="pregunta">Escribe tu pregunta:</label><br>
+    <textarea id="pregunta" name="pregunta" rows="4" cols="40" placeholder="Ej. ¿Cuál es el nivel inicial de alemán?"></textarea><br><br>
+
+    <input type="submit" value="Enviar Pregunta">
+  </form>
+</section>  
+        
+    </main>
+     <footer>
+    <p>&copy; 2025 Global Lingua </p>
+    <nav>
+    <hr>
+    <br>
+    <a href="https://www.facebook.com/" target="_blank">
+        <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.instagram.com/" target="_blank">
+        <i id="IG" class="fab fa-instagram"></i>
+    </a>
+   
+</nav>
+  </footer>
+</body>
+</html>
